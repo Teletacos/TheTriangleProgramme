@@ -23,8 +23,8 @@ public class Main {
 
           Point point5 = new Point(3, 3);
           Point point6 = new Point(5, 0);
-          Line line2 = new Line(origo, point5);
-          Line line3 = new Line(origo, point6);
+          Line line2 = new Line(new Point(origo), point5);
+          Line line3 = new Line(new Point(origo), point6);
 
           System.out.println("Line parallel 1: " + (line2.isParallel(line1) == true));
           System.out.println("Line parallel 2: " + (line3.isParallel(line1) == false));
@@ -36,13 +36,12 @@ public class Main {
           System.out.println("Triangle corner 3: " + (points[2].getX() == 5 && points[2].getY() == 1));
           System.out.println("Triangle circumference: " + (rta.circumference() == 12));
           System.out.println("Triangle area: " + (rta.area() == 6));
-          System.out.println(rta);
+          System.out.println("");
+          System.out.println("TEST FINISHED");
           System.out.println("-----------------------------------------------------------------------");
      }
 
      static void main(String[] args) {
           test();
-          EquilateralTriangle equiTriangle = new EquilateralTriangle(new Point(0, 0), 5);
-          System.out.println(equiTriangle);
      }
 }

@@ -50,6 +50,4 @@ public abstract class Triangle extends Polygon{
         }
         return true;
     }
-
-    // Debug
 }

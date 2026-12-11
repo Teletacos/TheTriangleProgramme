@@ -79,6 +79,6 @@ public class Point implements Transformable{
     // Print
     @Override
     public String toString(){
-        return "Point: (" + x + ", " + y + ")";
+        return "Point: (" + MathExtras.rtd(x, 2) + ", " + MathExtras.rtd(y, 2) + ")";
     }
 }

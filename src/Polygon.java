@@ -106,7 +106,7 @@ public abstract class Polygon extends Shape {
 
         output += "\t" + "Angles: ";
         for (double angle : degreeAngles()){
-            output += angle + "° ";
+            output += MathExtras.rtd(angle, 2) + "° ";
         }
         return output;
     }

@@ -4,15 +4,9 @@ public class Line implements Transformable {
 
     // Constructors
     public Line(Point startPoint, Point endPoint){
-        this.startPoint = new Point(startPoint);
-        this.endPoint = new Point(endPoint);
+        this.startPoint = startPoint;
+        this.endPoint = endPoint;
     }
-
-    public Line(double x1, double y1, double x2, double y2){
-        this.startPoint = new Point(x1, y1);
-        this.endPoint = new Point(x2, y2);
-    }
-
 
     // Computations
     public double deltaX(){
@@ -112,7 +106,7 @@ public class Line implements Transformable {
 
     @Override
     public String toString(){
-        String output = "Line: " + startPoint.toString() + " - " + endPoint.toString();
+        String output = "Line: " + startPoint + " - " + endPoint + " length: " + MathExtras.rtd(length(), 2);
         return output;
     }
 }
